@@ -1,0 +1,6 @@
+{
+  "name": "BrandCast by PCV",
+  "description": "Premium podcast recording studio and creative media production website for BrandCast by PCV. Your Voice. Your Story. Your Brand.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

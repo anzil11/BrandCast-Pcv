@@ -1,0 +1,15 @@
+:root {
+  --bc-navy: #073B78;
+  --bc-deep-navy: #062B55;
+  --bc-secondary-blue: #14569A;
+  --bc-white: #FFFFFF;
+  --bc-black: #090B10;
+  --bc-surface-light: #F5F7FA;
+  --bc-grey: #7C8795;
+
+  --bc-font-display: 'Manrope', system-ui, -apple-system, sans-serif;
+  --bc-font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  --bc-gradient-brand: linear-gradient(135deg, #062B55 0%, #073B78 52%, #14569A 100%);
+  --bc-gradient-dark: linear-gradient(180deg, #090B10 0%, #062B55 100%);
+}
