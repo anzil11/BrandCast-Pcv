@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ArrowDown, ArrowUpRight, ChevronLeft, ChevronRight } from 'lucide-react';
 import { STUDIO_IMAGE_URL } from '../data/siteData';
-import { BrandLogo } from './BrandLogo';
 import { SoundWave } from './SoundWave';
 
 interface HeroSlide {
@@ -211,7 +210,11 @@ export function HeroSlider() {
           >
             {current.showLogo ? (
               <div className="mb-6">
-                <BrandLogo variant="light" size="md" className="opacity-95" />
+                <img
+                  src="/assets/brandcast-logo-white.png"
+                  alt="BrandCast by PCV"
+                  className="h-8 sm:h-9 w-auto opacity-95"
+                />
               </div>
             ) : (
               <p className="mb-5 text-sm font-semibold text-[#96C0F0]">
