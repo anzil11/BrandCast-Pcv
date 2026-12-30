@@ -2,7 +2,6 @@ import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Menu, X, ArrowUpRight, MessageCircle } from 'lucide-react';
-import { BrandLogo } from './BrandLogo';
 import { BRAND_CONFIG, getWhatsAppUrl } from '../data/siteData';
 import { drawerItemVariants, drawerVariants } from '../animations/motionVariants';
 
@@ -63,7 +62,11 @@ export function Header() {
             className="bc-focus-ring flex items-center whitespace-nowrap shrink-0 rounded-md"
             aria-label="BrandCast by PCV — Home"
           >
-            <BrandLogo variant={useDarkChrome ? 'light' : 'navy'} size="md" />
+            <img
+              src={useDarkChrome ? '/assets/brandcast-logo-white.png' : '/assets/brandcast-logo.png'}
+              alt="BrandCast by PCV"
+              className="h-8 sm:h-9 w-auto"
+            />
           </Link>
 
           {/* Center/Right: Desktop Navigation */}
@@ -198,7 +201,11 @@ export function Header() {
           >
             <div className="flex h-18 items-center justify-between border-b border-white/10 px-5 sm:px-8">
               <Link to="/" onClick={() => setMobileOpen(false)} aria-label="BrandCast by PCV Home">
-                <BrandLogo variant="light" size="sm" />
+                <img
+                  src="/assets/brandcast-logo-white.png"
+                  alt="BrandCast by PCV"
+                  className="h-7 w-auto"
+                />
               </Link>
               <button
                 type="button"

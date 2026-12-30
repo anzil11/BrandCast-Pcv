@@ -28,7 +28,7 @@ export const BRAND_CONFIG = {
   phone: '+91 7994569100',
   whatsappNumber: '919947314511', // Digits only, country code included
   addressLine1: 'BrandCast by PCV Pattambi',
-  addressLine2: 'Suite / Floor, Street Name, City', // Editable placeholder
+  addressLine2: '', // Editable placeholder
   addressHours: 'Mon – Sat · By Appointment', // Editable placeholder
   mapsSearchQuery: 'BrandCast by PCV Studio', // Editable placeholder for external map link
   social: {
@@ -109,7 +109,7 @@ export const SERVICES: ServiceItem[] = [
     fullDescription:
       'Reach high-intent audiences precisely when they are ready to act. We plan, launch, and continuously optimize paid search and social campaigns backed by transparent reporting and ongoing performance analysis.',
     visual: 'plate-ads',
-    imageSrc: '/src/assets/images/Designer.png',
+    imageSrc: '/src/assets/images/service_digital_advertising_1798451719999.jpg',
     features: [
       'Google Ads',
       'Meta Ads',

@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom';
 import { ArrowUpRight, Instagram, Linkedin, Mail, MapPin, Phone, Youtube } from 'lucide-react';
-import { BrandLogo } from './BrandLogo';
 import { BRAND_CONFIG } from '../data/siteData';
 
 const QUICK_LINKS = [
@@ -31,7 +30,11 @@ export function Footer() {
           {/* Brand Column */}
           <div className="lg:col-span-4 space-y-6">
             <Link to="/" className="inline-block" aria-label="BrandCast by PCV">
-              <BrandLogo variant="light" size="md" />
+              <img
+                src="/assets/brandcast-logo-white.png"
+                alt="BrandCast by PCV"
+                className="h-8 sm:h-9 w-auto"
+              />
             </Link>
             <p className="max-w-sm text-sm leading-relaxed text-white/70">
               A dedicated podcast recording studio and creative media production brand built for
