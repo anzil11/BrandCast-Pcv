@@ -4,6 +4,7 @@ import {
   AlertCircle,
   CheckCircle2,
   ExternalLink,
+  Facebook,
   Instagram,
   Linkedin,
   Mail,
@@ -11,7 +12,6 @@ import {
   MessageCircle,
   Phone,
   Send,
-  Youtube,
 } from 'lucide-react';
 import { BRAND_CONFIG, getWhatsAppUrl } from '../data/siteData';
 import { EASE_EDITORIAL } from '../animations/motionVariants';
@@ -176,13 +176,13 @@ export function Contact() {
                       <Instagram className="h-4 w-4" />
                     </a>
                     <a
-                      href={BRAND_CONFIG.social.youtube}
+                      href={BRAND_CONFIG.social.facebook}
                       target="_blank"
                       rel="noopener noreferrer"
-                      aria-label="YouTube"
+                      aria-label="Facebook"
                       className="flex h-10 w-10 items-center justify-center rounded-lg border border-[#090B10]/12 text-[#090B10] transition-colors hover:border-[#073B78] hover:bg-[#073B78] hover:text-white"
                     >
-                      <Youtube className="h-4 w-4" />
+                      <Facebook className="h-4 w-4" />
                     </a>
                     <a
                       href={BRAND_CONFIG.social.linkedin}

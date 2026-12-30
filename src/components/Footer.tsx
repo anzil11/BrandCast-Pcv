@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowUpRight, Instagram, Linkedin, Mail, MapPin, Phone, Youtube } from 'lucide-react';
+import { ArrowUpRight, Facebook, Instagram, Linkedin, Mail, MapPin, Phone } from 'lucide-react';
 import { BRAND_CONFIG } from '../data/siteData';
 
 const QUICK_LINKS = [
@@ -54,13 +54,13 @@ export function Footer() {
                 <Instagram className="h-4 w-4" />
               </a>
               <a
-                href={BRAND_CONFIG.social.youtube}
+                href={BRAND_CONFIG.social.facebook}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="YouTube"
+                aria-label="Facebook"
                 className="flex h-10 w-10 items-center justify-center rounded-lg border border-white/15 text-white/75 transition-colors hover:border-white hover:bg-white hover:text-[#073B78]"
               >
-                <Youtube className="h-4 w-4" />
+                <Facebook className="h-4 w-4" />
               </a>
               <a
                 href={BRAND_CONFIG.social.linkedin}

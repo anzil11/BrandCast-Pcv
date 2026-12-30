@@ -32,9 +32,9 @@ export const BRAND_CONFIG = {
   addressHours: 'Mon – Sat · By Appointment', // Editable placeholder
   mapsSearchQuery: 'BrandCast by PCV Studio', // Editable placeholder for external map link
   social: {
-    instagram: 'https://instagram.com/', // Editable placeholder
-    youtube: 'https://youtube.com/', // Editable placeholder
-    linkedin: 'https://linkedin.com/', // Editable placeholder
+    instagram: 'https://www.instagram.com/brandcast.pcv/',
+    facebook: 'https://www.facebook.com/profile.php?id=61598183462078',
+    linkedin: 'https://www.linkedin.com/company/brandcastbypcv',
     spotify: 'https://open.spotify.com/', // Editable placeholder
   },
 };
