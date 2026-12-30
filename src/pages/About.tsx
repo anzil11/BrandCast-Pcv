@@ -48,7 +48,7 @@ export function About() {
         <img
           src={CONTENT_IMAGES.aboutTeam}
           alt="BrandCast by PCV creative production team reviewing footage at studio desk"
-          className="absolute inset-0 h-full w-full object-cover object-[50%_38%] opacity-55"
+          className="absolute inset-0 h-full w-full object-cover object-[50%_38%] opacity-55 transition-transform duration-700 ease-out hover:scale-[1.03]"
           referrerPolicy="no-referrer"
         />
         <div className="bc-hero-scrim absolute inset-0" />

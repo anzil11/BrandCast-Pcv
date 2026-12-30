@@ -100,7 +100,7 @@ export function Gallery() {
                 <button
                   type="button"
                   onClick={() => setSpotlightIndex(0)}
-                  className="group bc-focus-ring relative h-full w-full overflow-hidden rounded-2xl border border-[#090B10]/10 bg-[#090B10] aspect-[16/10] text-left"
+                  className="group bc-focus-ring relative h-full w-full overflow-hidden rounded-2xl border border-[#090B10]/10 bg-[#090B10] aspect-[16/10] text-left transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_44px_rgba(6,43,85,0.14)]"
                 >
                   <StudioVisual
                     variant={spotlightLeft.visual}
@@ -128,7 +128,7 @@ export function Gallery() {
                 <button
                   type="button"
                   onClick={() => setSpotlightIndex(1)}
-                  className="group bc-focus-ring relative w-full overflow-hidden rounded-2xl border border-[#090B10]/10 bg-[#090B10] aspect-[16/10] lg:aspect-auto lg:h-full text-left"
+                  className="group bc-focus-ring relative w-full overflow-hidden rounded-2xl border border-[#090B10]/10 bg-[#090B10] aspect-[16/10] lg:aspect-auto lg:h-full text-left transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_44px_rgba(6,43,85,0.14)]"
                 >
                   <StudioVisual
                     variant={spotlightRight.visual}

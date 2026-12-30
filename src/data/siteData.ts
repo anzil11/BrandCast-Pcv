@@ -25,7 +25,7 @@ export const BRAND_CONFIG = {
   fullName: 'BrandCast by PCV',
   tagline: 'Your Voice. Your Story. Your Brand.',
   email: 'brandcastbypcv@gmail.com', // Editable placeholder
-  phone: '+91 7994569100',
+  phones: ['+91 9947314511', '+91 7994569100'],
   whatsappNumber: '919947314511', // Digits only, country code included
   addressLine1: 'BrandCast by PCV Pattambi',
   addressLine2: '', // Editable placeholder
@@ -34,7 +34,8 @@ export const BRAND_CONFIG = {
   social: {
     instagram: 'https://www.instagram.com/brandcast.pcv/',
     facebook: 'https://www.facebook.com/profile.php?id=61598183462078',
-    linkedin: 'https://www.linkedin.com/company/brandcastbypcv',
+    linkedin: 'https://www.linkedin.com/in/brandcast/',
+    youtube: 'https://www.youtube.com/@Brandcastbypcv',
     spotify: 'https://open.spotify.com/', // Editable placeholder
   },
 };

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowUpRight, Facebook, Instagram, Linkedin, Mail, MapPin, Phone } from 'lucide-react';
+import { ArrowUpRight, Facebook, Instagram, Linkedin, Mail, MapPin, Phone, Youtube } from 'lucide-react';
 import { BRAND_CONFIG } from '../data/siteData';
 
 const QUICK_LINKS = [
@@ -71,6 +71,15 @@ export function Footer() {
               >
                 <Linkedin className="h-4 w-4" />
               </a>
+              <a
+                href={BRAND_CONFIG.social.youtube}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="YouTube"
+                className="flex h-10 w-10 items-center justify-center rounded-lg border border-white/15 text-white/75 transition-colors hover:border-white hover:bg-white hover:text-[#073B78]"
+              >
+                <Youtube className="h-4 w-4" />
+              </a>
             </div>
           </div>
 
@@ -123,9 +132,17 @@ export function Footer() {
               </li>
               <li className="flex items-start gap-3">
                 <Phone className="mt-0.5 h-4 w-4 shrink-0 text-white/50" />
-                <a href={`tel:${BRAND_CONFIG.phone.replace(/[^+\d]/g, '')}`} className="hover:text-white">
-                  {BRAND_CONFIG.phone}
-                </a>
+                <div className="flex flex-col">
+                  {BRAND_CONFIG.phones.map((phone) => (
+                    <a
+                      key={phone}
+                      href={`tel:${phone.replace(/[^+\d]/g, '')}`}
+                      className="hover:text-white"
+                    >
+                      {phone}
+                    </a>
+                  ))}
+                </div>
               </li>
               <li className="flex items-start gap-3">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-white/50" />

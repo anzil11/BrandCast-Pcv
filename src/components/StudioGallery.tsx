@@ -29,7 +29,7 @@ export function StudioGallery({
             onClick={() => setActiveIndex(idx)}
             whileHover={{ y: -3 }}
             transition={{ duration: 0.24, ease: [0.16, 1, 0.3, 1] }}
-            className="group bc-focus-ring flex h-full flex-col overflow-hidden rounded-2xl border border-[#090B10]/10 bg-white text-left transition-shadow duration-300 hover:shadow-[0_18px_40px_rgba(6,43,85,0.09)]"
+            className="group bc-focus-ring flex h-full flex-col overflow-hidden rounded-2xl border border-[#090B10]/10 bg-white text-left transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(6,43,85,0.09)]"
           >
             {/* Uniform 4:3 image frame — guarantees perfectly aligned rows with zero gaps */}
             <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#090B10]">

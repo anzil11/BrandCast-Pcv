@@ -20,7 +20,7 @@ export function PortfolioCard({
       layout
       whileHover={{ y: -4 }}
       transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
-      className="group relative flex flex-col overflow-hidden rounded-xl border border-[#090B10]/10 bg-white transition-shadow duration-300 hover:shadow-[0_20px_44px_rgba(6,43,85,0.1)]"
+      className="group relative flex flex-col overflow-hidden rounded-xl border border-[#090B10]/10 bg-white transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_20px_44px_rgba(6,43,85,0.1)]"
     >
       <div className={`relative w-full overflow-hidden bg-[#090B10] ${aspectClass}`}>
         <StudioVisual

@@ -12,6 +12,7 @@ import {
   MessageCircle,
   Phone,
   Send,
+  Youtube,
 } from 'lucide-react';
 import { BRAND_CONFIG, getWhatsAppUrl } from '../data/siteData';
 import { EASE_EDITORIAL } from '../animations/motionVariants';
@@ -124,12 +125,17 @@ export function Contact() {
                     </div>
                     <div>
                       <p className="font-semibold text-[#090B10]">Phone</p>
-                      <a
-                        href={`tel:${BRAND_CONFIG.phone.replace(/[^+\d]/g, '')}`}
-                        className="text-[#7C8795] hover:text-[#073B78]"
-                      >
-                        {BRAND_CONFIG.phone}
-                      </a>
+                      <div className="flex flex-col">
+                        {BRAND_CONFIG.phones.map((phone) => (
+                          <a
+                            key={phone}
+                            href={`tel:${phone.replace(/[^+\d]/g, '')}`}
+                            className="text-[#7C8795] hover:text-[#073B78]"
+                          >
+                            {phone}
+                          </a>
+                        ))}
+                      </div>
                     </div>
                   </li>
 
@@ -192,6 +198,15 @@ export function Contact() {
                       className="flex h-10 w-10 items-center justify-center rounded-lg border border-[#090B10]/12 text-[#090B10] transition-colors hover:border-[#073B78] hover:bg-[#073B78] hover:text-white"
                     >
                       <Linkedin className="h-4 w-4" />
+                    </a>
+                    <a
+                      href={BRAND_CONFIG.social.youtube}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="YouTube"
+                      className="flex h-10 w-10 items-center justify-center rounded-lg border border-[#090B10]/12 text-[#090B10] transition-colors hover:border-[#073B78] hover:bg-[#073B78] hover:text-white"
+                    >
+                      <Youtube className="h-4 w-4" />
                     </a>
                   </div>
                 </div>

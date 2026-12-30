@@ -42,7 +42,7 @@ export function PodcastStudio() {
         <img
           src={STUDIO_IMAGE_URL}
           alt="BrandCast by PCV main podcast recording room"
-          className="absolute inset-0 h-full w-full object-cover object-[50%_58%]"
+          className="absolute inset-0 h-full w-full object-cover object-[50%_58%] transition-transform duration-700 ease-out hover:scale-[1.03]"
           loading="eager"
           decoding="sync"
           referrerPolicy="no-referrer"

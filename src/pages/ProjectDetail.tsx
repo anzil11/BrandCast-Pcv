@@ -150,7 +150,7 @@ export function ProjectDetail() {
                 <MotionStaggerItem key={item.slug}>
                   <Link
                     to={`/portfolio/${item.slug}`}
-                    className="group block h-full overflow-hidden rounded-xl border border-[#090B10]/10 bg-white transition-shadow hover:shadow-lg"
+                    className="group block h-full overflow-hidden rounded-xl border border-[#090B10]/10 bg-white transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
                   >
                     <div className="aspect-[16/10] overflow-hidden">
                       <StudioVisual

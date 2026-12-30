@@ -166,7 +166,7 @@ export function StudioVisual({
           decoding={priority ? 'sync' : 'async'}
           referrerPolicy="no-referrer"
           onError={() => setImgFailed(true)}
-          className={`h-full w-full object-cover transition-transform duration-700 ease-out ${imgClassName}`}
+          className={`h-full w-full object-cover transition-transform duration-700 ease-out hover:scale-[1.03] ${imgClassName}`}
         />
       </div>
     );
@@ -185,7 +185,7 @@ export function StudioVisual({
           referrerPolicy="no-referrer"
           onError={() => setImgFailed(true)}
           style={{ objectPosition: crop.objectPosition }}
-          className={`h-full w-full object-cover transition-transform duration-700 ease-out ${crop.scale} ${imgClassName}`}
+          className={`h-full w-full object-cover transition-transform duration-700 ease-out hover:scale-[1.03] ${crop.scale} ${imgClassName}`}
         />
         {crop.overlay && (
           <div className={`pointer-events-none absolute inset-0 ${crop.overlay}`} />

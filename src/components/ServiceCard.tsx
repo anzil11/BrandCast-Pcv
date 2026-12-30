@@ -14,7 +14,7 @@ export function ServiceCard({ service, compact = false }: ServiceCardProps) {
     <motion.article
       whileHover={{ y: -4 }}
       transition={{ duration: 0.24, ease: [0.16, 1, 0.3, 1] }}
-      className="group flex h-full flex-col overflow-hidden rounded-xl border border-[#090B10]/10 bg-white transition-shadow duration-300 hover:shadow-[0_18px_40px_rgba(6,43,85,0.08)]"
+      className="group flex h-full flex-col overflow-hidden rounded-xl border border-[#090B10]/10 bg-white transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(6,43,85,0.08)]"
     >
       <div className={`relative overflow-hidden ${compact ? 'aspect-[16/10]' : 'aspect-[16/10]'}`}>
         <StudioVisual

@@ -147,7 +147,7 @@ export function Services() {
                       isReversed ? 'lg:order-2' : 'lg:order-1'
                     }`}
                   >
-                    <div className="group overflow-hidden rounded-2xl border border-[#090B10]/10 bg-[#090B10] shadow-[0_14px_40px_rgba(6,43,85,0.08)]">
+                    <div className="group overflow-hidden rounded-2xl border border-[#090B10]/10 bg-[#090B10] shadow-[0_14px_40px_rgba(6,43,85,0.08)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_44px_rgba(6,43,85,0.14)]">
                       <div className="aspect-[4/3] w-full overflow-hidden">
                         <StudioVisual
                           variant={service.visual}

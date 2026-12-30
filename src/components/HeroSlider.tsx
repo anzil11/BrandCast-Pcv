@@ -25,7 +25,7 @@ const SLIDES: HeroSlide[] = [
   {
     id: 'podcast-studio',
     eyebrow: 'Podcast Studio & Creative Media',
-    headline: 'Your Voice. Your Story. Your Brand.',
+    headline: 'Your Voice.\nYour Story. Your Brand',
     description: 'Where powerful conversations become unforgettable content.',
     imageSrc: STUDIO_IMAGE_URL,
     imageAlt: 'BrandCast by PCV podcast recording studio set',
@@ -159,7 +159,7 @@ export function HeroSlider() {
               src={current.imageSrc}
               alt={current.imageAlt}
               style={{ objectPosition: current.objectPosition }}
-              className="h-full w-full object-cover"
+              className="h-full w-full object-cover transition-transform duration-700 ease-out hover:scale-[1.03]"
               loading="eager"
               decoding="sync"
               referrerPolicy="no-referrer"
@@ -222,7 +222,7 @@ export function HeroSlider() {
               </p>
             )}
 
-            <h1 className="font-display text-[clamp(2.35rem,5.6vw,5.1rem)] font-extrabold leading-[1.03] tracking-[-0.03em] text-white">
+            <h1 className="font-display whitespace-pre-line text-[clamp(2.35rem,5.6vw,5.1rem)] font-extrabold leading-[1.03] tracking-[-0.03em] text-white">
               {current.headline}
             </h1>
 

@@ -143,7 +143,7 @@ export function StudioShowcaseHighlight() {
                     loading="eager"
                     decoding="sync"
                     referrerPolicy="no-referrer"
-                    className="h-full w-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.02]"
+                    className="h-full w-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                   />
 
                   {/* Optical Spotlight Reticle — appears only while user highlights a feature */}
